@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1920px" height="853px" viewBox="0 0 1920 853" transform="rotate(0) scale(1, 1)">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.245" y1="0.255" x2="1.622" y2="1.468" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#ffffff" data-originalstopcolor="#ffffff"/>
+      <stop offset="0.055" stop-color="#ffffff" data-originalstopcolor="#ffffff"/>
+      <stop offset="1" stop-color="#f02c80" stop-opacity="0.349" data-originalstopcolor="#f02c80"/>
+    </linearGradient>
+  </defs>
+  <rect id="Rectangle_153173" width="1920" height="853" fill="url(#linear-gradient)"/>
+</svg>

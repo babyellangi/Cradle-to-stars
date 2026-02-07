@@ -1,0 +1,14 @@
+<svg id="Group_81485" data-name="Group 81485" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1919.627px" height="523.676px" viewBox="0 0 1919.627 523.676" transform="rotate(0) scale(1, 1)">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#fdfeff" data-originalstopcolor="#fdfeff"/>
+      <stop offset="0.065" stop-color="#fdfeff" data-originalstopcolor="#fdfeff"/>
+      <stop offset="0.195" stop-color="#fbbfd9" data-originalstopcolor="#fbbfd9"/>
+      <stop offset="0.454" stop-color="#f88fc5" data-originalstopcolor="#f88fc5"/>
+      <stop offset="0.815" stop-color="#f55fb1" data-originalstopcolor="#f55fb1"/>
+      <stop offset="0.919" stop-color="#f55fb1" data-originalstopcolor="#f55fb1"/>
+      <stop offset="1" stop-color="#f55fb1" data-originalstopcolor="#f55fb1"/>
+    </linearGradient>
+  </defs>
+  <rect id="Rectangle_162" width="1919.627" height="523.676" opacity="0.3" fill="url(#linear-gradient)"/>
+</svg>

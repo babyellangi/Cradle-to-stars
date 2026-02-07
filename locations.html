@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta http-equiv="content-type" content="text/html;charset=utf-8" />
+    <meta charset="utf-8">
+    <meta name="description" content="Cradle to Stars Locations - Visit our preschools in JP Nagar and Vijaya Bank Layout, Bengaluru." />
+    <meta name="keywords" content="Cradle to Stars Locations, JP Nagar, Vijaya Bank Layout, Bengaluru">
+
+    <title>Locations | Cradle to Stars | Best Preschool & Daycare</title>
+
+    <!-- Stylesheets -->
+    <link rel="canonical" href="https://appleblossom.net.in/locations">
+    <link href="assets/css/bootstrap.css" rel="stylesheet">
+    <link href="assets/css/style.css" rel="stylesheet">
+    <link href="assets/css/responsive.css" rel="stylesheet">
+    <link href="assets/css/color.css" rel="stylesheet">
+    <link href="assets/css/fontawesome-all.css" rel="stylesheet">
+    <link href="assets/css/animate.css" rel="stylesheet">
+    <link href="assets/css/custom-animate.css" rel="stylesheet">
+    <link href="assets/css/flaticon.css" rel="stylesheet">
+    <link href="assets/css/owl.css" rel="stylesheet">
+    <link href="assets/css/swiper.min.css" rel="stylesheet">
+    <link rel="shortcut icon" href="assets/image/logo.png" type="image/x-icon">
+    <link rel="icon" href="assets/image/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <!-- Responsive -->
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+        }
+
+        .page-wrapper {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        .locations-section {
+            padding: 30px 15px;
+            background: white;
+            flex: 1;
+        }
+
+        .locations-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .cards-wrapper {
+            width: 100%;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        .welcome-text {
+            text-align: center;
+            margin-bottom: 20px;
+            padding: 15px 0;
+        }
+
+        .welcome-text h2 {
+            font-size: 28px;
+            font-weight: bold;
+            color: #f02c80;
+            margin: 0 0 8px 0;
+        }
+
+        .welcome-text p {
+            font-size: 14px;
+            color: #666;
+            margin: 0;
+        }
+
+        .location-card {
+            background: #f9f9f9;
+            border-radius: 12px;
+            padding: 20px;
+            margin: 20px 0;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            text-align: center;
+            border: 2px solid #f02c80;
+        }
+
+        .location-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+        }
+
+        .location-icon {
+            font-size: 36px;
+            color: #f02c80;
+            margin-bottom: 10px;
+        }
+
+        .location-card h3 {
+            font-size: 20px;
+            font-weight: bold;
+            color: #222;
+            margin: 8px 0;
+        }
+
+        .location-card p {
+            font-size: 13px;
+            color: #666;
+            margin: 5px 0;
+            line-height: 1.4;
+        }
+
+        .location-details {
+            margin: 12px 0;
+            padding: 10px 0;
+            border-top: 1px solid #ddd;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .location-details p {
+            margin: 4px 0;
+            font-size: 12px;
+        }
+
+        .location-details strong {
+            color: #f02c80;
+            font-size: 12px;
+        }
+
+        .map-button {
+            display: inline-block;
+            background-color: #f02c80;
+            color: white;
+            padding: 10px 25px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 13px;
+            margin-top: 12px;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+            border: none;
+            cursor: pointer;
+        }
+
+        .map-button:hover {
+            background-color: #b3362d;
+            transform: scale(1.05);
+            text-decoration: none;
+            color: white;
+        }
+
+        .map-button i {
+            margin-right: 6px;
+        }
+
+        .title-card {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .title-card h1 {
+            font-size: 26px;
+            font-weight: bold;
+            color: #222;
+            margin: 0 0 8px 0;
+        }
+
+        .title-card p {
+            font-size: 14px;
+            color: #666;
+            margin: 0;
+        }
+
+        .main-footer {
+            background-color: #222;
+            color: #fff;
+            padding: 20px 15px;
+            text-align: center;
+            font-size: 12px;
+        }
+
+        .main-footer p {
+            margin: 5px 0;
+        }
+
+        @media (max-width: 480px) {
+            .locations-section {
+                padding: 20px 10px;
+            }
+
+            .welcome-text h2 {
+                font-size: 24px;
+            }
+
+            .location-card {
+                padding: 15px;
+                margin: 8px 0;
+            }
+
+            .location-card h3 {
+                font-size: 18px;
+            }
+
+            .title-card h1 {
+                font-size: 22px;
+            }
+
+            .map-button {
+                padding: 9px 20px;
+                font-size: 12px;
+            }
+        }
+
+        @media (min-width: 769px) {
+            .locations-section {
+                padding: 50px 20px;
+            }
+
+            .welcome-text h2 {
+                font-size: 32px;
+            }
+
+            .cards-wrapper {
+                display: flex;
+                gap: 20px;
+                max-width: 1000px;
+            }
+
+            .location-card {
+                flex: 1;
+                padding: 30px;
+                margin: 0;
+            }
+
+            .location-card h3 {
+                font-size: 24px;
+            }
+
+            .title-card h1 {
+                font-size: 36px;
+            }
+
+            .map-button {
+                padding: 12px 30px;
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="page-wrapper">
+
+        <!-- Locations Section -->
+        <section class="locations-section">
+            <div class="locations-container">
+                <div class="welcome-text">
+                    <h2>Welcome to Cradle to Stars</h2>
+                    <p>Discover our two convenient locations designed to serve your family</p>
+                </div>
+
+                <div class="title-card">
+                    <h1>Our Locations</h1>
+                    <p>Visit us at one of our two convenient locations in Bengaluru</p>
+                </div>
+
+                <div class="cards-wrapper">
+                    <!-- Location 1: JP Nagar -->
+                    <div class="location-card">
+                        <div class="location-icon">
+                            <i class="fa fa-map-marker"></i>
+                        </div>
+                        <h3>JP Nagar</h3>
+                        <p>Cradle to Stars - JP Nagar Branch</p>
+                        
+                        <div class="location-details">
+                            <p><strong>Address:</strong></p>
+                            <p>JP Nagar, Bengaluru, Karnataka</p>
+                            <p><strong>Phone:</strong> +91-9591977740</p>
+                        </div>
+
+                        <a href="https://www.google.com/maps/search/Cradle+to+Stars+JP+Nagar+Bengaluru" target="_blank" class="map-button">
+                            <i class="fa fa-map"></i>Open in Google Maps
+                        </a>
+                    </div>
+
+                    <!-- Location 2: Vijaya Bank Layout -->
+                    <div class="location-card">
+                        <div class="location-icon">
+                            <i class="fa fa-map-marker"></i>
+                        </div>
+                        <h3>Vijaya Bank Layout</h3>
+                        <p>Cradle to Stars - Vijaya Bank Layout Branch</p>
+                        
+                        <div class="location-details">
+                            <p><strong>Address:</strong></p>
+                            <p>Vijaya Bank Layout, Bengaluru, Karnataka</p>
+                            <p><strong>Phone:</strong> +91-9591977740</p>
+                        </div>
+
+                        <a href="https://www.google.com/maps/search/Cradle+to+Stars+Vijaya+Bank+Layout+Bengaluru" target="_blank" class="map-button">
+                            <i class="fa fa-map"></i>Open in Google Maps
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="main-footer">
+            <p>&copy; 2025 Cradle to Stars. All rights reserved.</p>
+            <p>Best Preschool & Daycare in Bengaluru</p>
+        </footer>
+
+    </div>
+
+    <!-- Scripts -->
+    <script src="assets/js/jquery.js"></script>
+    <script src="assets/js/bootstrap.min.js"></script>
+</body>
+
+</html>
